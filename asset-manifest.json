@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/perfumy-pro/static/css/main.d3df5433.css",
+    "main.js": "/perfumy-pro/static/js/main.2554a07e.js",
+    "static/media/image.png": "/perfumy-pro/static/media/image.ce0922a5c2beb197b5fc.png",
+    "static/media/image2.png": "/perfumy-pro/static/media/image2.220eb8306792757b59db.png",
+    "static/media/images1.jpg": "/perfumy-pro/static/media/images1.5f8340bc031f83f4090a.jpg",
+    "index.html": "/perfumy-pro/index.html",
+    "main.d3df5433.css.map": "/perfumy-pro/static/css/main.d3df5433.css.map",
+    "main.2554a07e.js.map": "/perfumy-pro/static/js/main.2554a07e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3df5433.css",
+    "static/js/main.2554a07e.js"
+  ]
+}
